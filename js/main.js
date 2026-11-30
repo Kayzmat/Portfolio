@@ -1,31 +1,13 @@
 /* ==========================================================================
    Portfolio — interactions communes
-   Thème, menu mobile, header, animations, filtres, lightbox, copie, toast.
+   Menu mobile, header, animations, filtres, lightbox, copie, toast.
    Aucun framework : chaque module vérifie la présence de ses éléments.
    ========================================================================== */
 
 const root = document.documentElement;
 const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
-/* ── Thème clair / sombre ── */
-function currentTheme() {
-  return root.dataset.theme || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
-}
 
-function initTheme() {
-  const buttons = document.querySelectorAll('[data-theme-toggle]');
-  const sync = () => {
-    const next = currentTheme() === 'dark' ? 'clair' : 'sombre';
-    buttons.forEach(btn => btn.setAttribute('aria-label', `Activer le thème ${next}`));
-  };
-  buttons.forEach(btn => btn.addEventListener('click', () => {
-    const theme = currentTheme() === 'dark' ? 'light' : 'dark';
-    root.dataset.theme = theme;
-    try { localStorage.setItem('theme', theme); } catch (e) { /* stockage indisponible */ }
-    sync();
-  }));
-  sync();
-}
 
 /* ── Menu mobile ── */
 function initNav() {
@@ -181,8 +163,22 @@ function initContactForm() {
   });
 }
 
+/* ── Projets : ouvrir la fiche visée par l'ancre (#sigeansud…) ── */
+function initProjectAnchor() {
+  const openTarget = () => {
+    const id = decodeURIComponent(location.hash.slice(1));
+    const target = id && document.getElementById(id);
+    if (target && target.tagName === 'DETAILS') {
+      target.open = true;
+      target.scrollIntoView();
+    }
+  };
+  openTarget();
+  window.addEventListener('hashchange', openTarget);
+}
+
 function init() {
-  initTheme();
+  initProjectAnchor();
   initNav();
   initHeader();
   initReveal();

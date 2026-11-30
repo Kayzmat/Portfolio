@@ -4,28 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Projets — Matéo Gonçalves Mota</title>
-  <meta name="description" content="Projets de Matéo Gonçalves Mota : applications WinDev en entreprise, application mobile Android et API Symfony, applications web PHP/MySQL, site WordPress, infrastructure réseau." />
+  <meta name="description" content="Projets de BTS SIO de Matéo Gonçalves Mota : application Android et API Symfony, applications web PHP/MySQL, site WordPress pour un client, infrastructure Windows et Linux, et ce portfolio." />
   <meta name="author" content="Matéo Gonçalves Mota" />
   <link rel="canonical" href="https://kayzmat.github.io/Portfolio/projects.html" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:site_name" content="Matéo Gonçalves Mota — Portfolio" />
   <meta property="og:title" content="Projets — Matéo Gonçalves Mota" />
-  <meta property="og:description" content="Projets de Matéo Gonçalves Mota : applications WinDev en entreprise, application mobile Android et API Symfony, applications web PHP/MySQL, site WordPress, infrastructure réseau." />
+  <meta property="og:description" content="Projets de BTS SIO de Matéo Gonçalves Mota : application Android et API Symfony, applications web PHP/MySQL, site WordPress pour un client, infrastructure Windows et Linux, et ce portfolio." />
   <meta property="og:url" content="https://kayzmat.github.io/Portfolio/projects.html" />
   <meta property="og:image" content="https://kayzmat.github.io/Portfolio/assets/images/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Matéo Gonçalves Mota — développeur d'applications en alternance" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#1d2250" />
+  <meta name="theme-color" content="#f4f1ea" />
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})();</script>
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/main.js" defer></script>
 </head>
@@ -34,8 +34,7 @@
 
   <header class="site-header">
     <div class="container header__inner">
-      <a class="brand" href="index.html" aria-label="Matéo Gonçalves Mota — accueil">
-        <span class="brand__mark" aria-hidden="true">M<span>G</span></span>
+      <a class="brand" href="index.html" aria-label="Matéo Gonçalves Mota, accueil">
         <span class="brand__text">Matéo Gonçalves Mota</span>
       </a>
 
@@ -55,10 +54,6 @@
       </nav>
 
       <div class="header__actions">
-        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Changer de thème">
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        </button>
         <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Ouvrir le menu">
           <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
@@ -71,122 +66,177 @@
     <section class="page-hero" aria-labelledby="page-title">
       <div class="container">
         <p class="eyebrow">Projets</p>
-        <h1 id="page-title">Ce que j'ai construit</h1>
+        <h1 id="page-title" style="margin-top:.75rem;">Projets de BTS et personnels</h1>
         <p class="lead">
-          Des applications réalisées en entreprise et pendant le BTS SIO, souvent en équipe. Pour chacune : le besoin,
-          mon rôle exact, les choix techniques et ce que j'en ai appris.
+          Pendant le BTS SIO, presque tous en équipe. Pour chacun : le besoin, mon rôle exact et ce que j'en ai retenu.
+          Les projets réalisés en entreprise sont sur la page <a href="alternance.html">Alternance</a>.
         </p>
       </div>
     </section>
 
-    <section class="section" aria-labelledby="list-title">
+    <section class="section" aria-label="Liste des projets">
       <div class="container">
-        <h2 id="list-title" class="visually-hidden">Liste des projets</h2>
-        <div class="filters" role="group" aria-label="Filtrer les projets" data-filters="#project-list" data-filters-status="#filter-status">
-          <button class="filter" type="button" data-filter="all" aria-pressed="true">Tous</button>
-          <button class="filter" type="button" data-filter="pro" aria-pressed="false">En entreprise</button>
-          <button class="filter" type="button" data-filter="web" aria-pressed="false">Web</button>
-          <button class="filter" type="button" data-filter="mobile" aria-pressed="false">Mobile</button>
-          <button class="filter" type="button" data-filter="applicatif" aria-pressed="false">Applicatif</button>
-          <button class="filter" type="button" data-filter="reseau" aria-pressed="false">Réseau</button>
-        </div>
-        <p id="filter-status" class="visually-hidden" aria-live="polite"></p>
+        <div class="project-list">
 
-        <div class="grid grid--3" id="project-list">
+          <details class="project" id="sigeansud" open>
+            <summary>
+              <span class="project__title">SIGEANSUD : tracer chaque repas d'un parc animalier</span>
+              <span class="project__meta">AP4 · 5 mois · équipe de 4 · Java Android, Symfony 7, API REST</span>
+            </summary>
+            <div class="project__body">
+              <div>
+                <h4>Le besoin</h4>
+                <p>Le parc gérait l'alimentation de ses animaux à la main. Il voulait savoir qui avait nourri quel animal, à quelle heure et en quelle quantité.</p>
+                <h4>La solution de l'équipe</h4>
+                <p>Une application Android pour les soigneurs, un back-office web pour les gestionnaires, et une API REST Symfony 7 entre les deux.</p>
+                <h4>Mon rôle : l'application Android</h4>
+                <ul class="bullets">
+                  <li>Maquettes des écrans, pensées pour une saisie rapide sur le terrain.</li>
+                  <li>Développement natif en Java : saisie d'un repas, animaux par espèce, menus du jour, historique.</li>
+                  <li>Appels à l'API : récupération des menus, envoi des repas saisis.</li>
+                  <li>Chaque soigneur ne voit que les espèces qui lui sont affectées.</li>
+                </ul>
+                <h4>Ce que j'en retiens</h4>
+                <p>Se mettre d'accord sur les routes et les formats de l'API avant de coder permet au mobile et au back-office d'avancer en parallèle.</p>
+              </div>
+              <div class="project__media">
+                <figure class="figure"><button class="zoomable" type="button" data-zoom aria-label="Agrandir la capture du back-office"><img src="img/sigeansud-backoffice.jpg" width="1447" height="656" loading="lazy" alt="Back-office SIGEANSUD : nombre de soignants, d'espèces et de menus" /></button><figcaption>Back-office des gestionnaires.</figcaption></figure>
+                <figure class="figure" style="max-width:200px;"><button class="zoomable" type="button" data-zoom aria-label="Agrandir la capture de l'application mobile"><img src="img/sigeansud-mobile.png" width="204" height="441" loading="lazy" alt="Menu de l'application Android : saisir un repas, animaux par espèce, menus du jour, historique des repas" /></button><figcaption>Application des soigneurs.</figcaption></figure>
+              </div>
+            </div>
+          </details>
 
-          <article class="card card--link" data-filter-item="pro applicatif" data-reveal>
-            <div class="card__media"><img src="img/base-methodes.png" width="1185" height="666" loading="lazy" alt="Fenêtre WinDev de la Base Méthodes" /></div>
-            <div class="card__body">
-              <p class="card__kicker"><span>Alternance · AMIPI</span><span>2026–27</span></p>
-              <h3><a class="card__stretch" href="alternance.html#base-methodes">Base Méthodes</a></h3>
-              <p>Checklists des moyens de production numériques, validation par 5 responsables, e-mails automatiques et historique.</p>
-              <ul class="tags"><li class="tag tag--accent">WinDev 2024</li><li class="tag">SQL</li><li class="tag">AS400</li></ul>
+          <details class="project" id="triathlon">
+            <summary>
+              <span class="project__title">Fédération de triathlon : clubs, inscriptions et résultats</span>
+              <span class="project__meta">AP3 · 2 mois · équipe de 4 · PHP MVC, MySQL, Merise</span>
+            </summary>
+            <div class="project__body">
+              <div>
+                <h4>Le besoin</h4>
+                <p>Une application web sécurisée pour gérer les compétitions, les clubs et les licenciés, avec deux profils : gestionnaire fédéral et responsable de club.</p>
+                <h4>Mon rôle</h4>
+                <ul class="bullets">
+                  <li>Cahier des charges et schéma de navigation.</li>
+                  <li>Base de données : MCD Merise, schéma MySQL et jeux de test.</li>
+                  <li>Développement PHP/MVC du tableau de bord administrateur et de l'espace licencié.</li>
+                </ul>
+                <h4>Ce que j'en retiens</h4>
+                <p>Concevoir la base en premier a évité beaucoup de retours en arrière. J'ai aussi appris à découper le travail pour que quatre personnes avancent sans se bloquer.</p>
+              </div>
+              <div class="project__media">
+                <figure class="figure"><button class="zoomable" type="button" data-zoom aria-label="Agrandir la capture du tableau de bord"><img src="img/triathlon-admin.jpg" width="1346" height="643" loading="lazy" alt="Tableau de bord administrateur de l'application triathlon" /></button><figcaption>Tableau de bord administrateur.</figcaption></figure>
+              </div>
             </div>
-          </article>
+          </details>
 
-          <article class="card card--link" data-filter-item="pro applicatif" data-reveal="2">
-            <div class="card__media card__media--placeholder">
-              <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.6 13.4l-7.2 7.2a2 2 0 01-2.8 0L2 12V2h10l8.6 8.6a2 2 0 010 2.8z"/><circle cx="7" cy="7" r="1.5"/></svg><span class="small">Outil interne — pas de capture publique</span></div>
+          <details class="project" id="tellis">
+            <summary>
+              <span class="project__title">Tellis : réserver son stand sur un salon</span>
+              <span class="project__meta">BTS · 3 mois · équipe · PHP, JavaScript, MySQL</span>
+            </summary>
+            <div class="project__body">
+              <div>
+                <h4>Le besoin</h4>
+                <p>Les exposants réservent un emplacement sur un plan interactif et suivent leur inscription. Les organisateurs gèrent les espaces et valident les inscriptions.</p>
+                <h4>Mon rôle</h4>
+                <ul class="bullets">
+                  <li>Analyse des besoins, parcours utilisateurs et planification en lots.</li>
+                  <li>Page d'administration des organisateurs.</li>
+                  <li>Tout le JavaScript du site : interactions et validation des formulaires.</li>
+                </ul>
+                <h4>Ce que j'en retiens</h4>
+                <p>Chaque interaction à coder découlait d'un parcours déjà décrit dans le cahier des charges : peu d'allers-retours.</p>
+              </div>
+              <div class="project__media">
+                <figure class="figure"><button class="zoomable" type="button" data-zoom aria-label="Agrandir le plan des emplacements"><img src="img/tellis-plan.png" loading="lazy" alt="Plan interactif des emplacements du salon" /></button><figcaption>Plan interactif des emplacements.</figcaption></figure>
+              </div>
             </div>
-            <div class="card__body">
-              <p class="card__kicker"><span>Alternance · AMIPI</span><span>2026–27</span></p>
-              <h3><a class="card__stretch" href="alternance.html#etiquettes">Impression d'étiquettes</a></h3>
-              <p>Une interface qui remplace des commandes saisies à la main : l'impression devient rapide et accessible à tous.</p>
-              <ul class="tags"><li class="tag tag--accent">WinDev 2024</li><li class="tag">AS400</li></ul>
-            </div>
-          </article>
+          </details>
 
-          <article class="card card--link" data-filter-item="mobile web" data-reveal="3">
-            <div class="card__media"><img src="img/sigeansud-backoffice.jpg" width="1447" height="656" loading="lazy" alt="Back-office SIGEANSUD" /></div>
-            <div class="card__body">
-              <p class="card__kicker"><span>BTS · équipe de 4</span><span>5 mois</span></p>
-              <h3><a class="card__stretch" href="project-sigeansud.html">SIGEANSUD — repas des animaux</a></h3>
-              <p>App Android pour les soigneurs, back-office web et API REST Symfony 7 pour tracer chaque repas d'un parc animalier.</p>
-              <ul class="tags"><li class="tag tag--accent">Java · Android</li><li class="tag">Symfony 7</li><li class="tag">API REST</li></ul>
+          <details class="project" id="castellane">
+            <summary>
+              <span class="project__title">Castellane Auto : en finir avec le planning mural</span>
+              <span class="project__meta">AP2 · 1 mois · équipe de 3 · PHP, MySQL</span>
+            </summary>
+            <div class="project__body">
+              <div>
+                <h4>Le besoin</h4>
+                <p>Une auto-école de dix moniteurs gérait leçons, moniteurs et véhicules sur des plannings muraux et des fiches cartonnées.</p>
+                <h4>Mon rôle</h4>
+                <ul class="bullets">
+                  <li>Création de la base MySQL à partir du MCD et jeu de données cohérent.</li>
+                  <li>Gestion des véhicules : ajout, modification, suppression, avec validation côté serveur.</li>
+                </ul>
+                <h4>Ce que j'en retiens</h4>
+                <p>Un projet court pour maîtriser les bases : passer d'un modèle conceptuel à une vraie base, puis écrire un CRUD propre.</p>
+              </div>
+              <div class="project__media">
+                <figure class="figure"><button class="zoomable" type="button" data-zoom aria-label="Agrandir la capture de l'accueil"><img src="img/castellane-accueil.jpg" width="1600" height="793" loading="lazy" alt="Page d'accueil de l'application Castellane Auto" /></button><figcaption>Page d'accueil.</figcaption></figure>
+              </div>
             </div>
-          </article>
+          </details>
 
-          <article class="card card--link" data-filter-item="web" data-reveal>
-            <div class="card__media"><img src="img/triathlon-admin.jpg" width="1346" height="643" loading="lazy" alt="Tableau de bord de l'application triathlon" /></div>
-            <div class="card__body">
-              <p class="card__kicker"><span>BTS · équipe de 4</span><span>2 mois</span></p>
-              <h3><a class="card__stretch" href="project-triathlon.html">Fédération de triathlon</a></h3>
-              <p>Application web sécurisée pour gérer clubs, licenciés, inscriptions, dossards et résultats des compétitions.</p>
-              <ul class="tags"><li class="tag tag--accent">PHP · MVC</li><li class="tag">MySQL</li><li class="tag">Merise</li></ul>
+          <details class="project" id="bst79">
+            <summary>
+              <span class="project__title">bst79 : un site WordPress pour une vraie entreprise</span>
+              <span class="project__meta">AP1 · 7 semaines · équipe de 4 · client réel · WordPress</span>
+            </summary>
+            <div class="project__body">
+              <div>
+                <h4>Le besoin</h4>
+                <p>Un site vitrine lisible sur mobile et bien référencé, que l'entreprise puisse mettre à jour elle-même. Le site n'est plus en ligne.</p>
+                <h4>Mon rôle</h4>
+                <p>La page « À propos » : structure, rédaction, intégration dans le thème, vérifications sur mobile.</p>
+                <h4>Ce que j'en retiens</h4>
+                <p>Écrire pour les visiteurs du client, pas pour le correcteur, et livrer à une date fixée.</p>
+              </div>
             </div>
-          </article>
+          </details>
 
-          <article class="card card--link" data-filter-item="web" data-reveal="2">
-            <div class="card__media"><img src="img/tellis-connexion.jpg" width="1600" height="793" loading="lazy" alt="Connexion à la plateforme Tellis" /></div>
-            <div class="card__body">
-              <p class="card__kicker"><span>BTS · équipe</span><span>3 mois</span></p>
-              <h3><a class="card__stretch" href="project-tellis.html">Tellis — réservation d'un salon</a></h3>
-              <p>Plateforme de réservation d'emplacements pour exposants, avec plan interactif et tableau de bord organisateur.</p>
-              <ul class="tags"><li class="tag tag--accent">PHP</li><li class="tag">JavaScript</li><li class="tag">MySQL</li></ul>
+          <details class="project" id="infrastructure">
+            <summary>
+              <span class="project__title">Infrastructure Windows et Linux</span>
+              <span class="project__meta">AP0 · 2 mois · Windows Server, Debian, Cisco Packet Tracer</span>
+            </summary>
+            <div class="project__body">
+              <div>
+                <h4>L'objectif</h4>
+                <p>Monter un réseau d'entreprise simulé : domaine Active Directory, serveur web Apache sous Debian, VLAN, DNS et DHCP.</p>
+                <h4>Ce que j'ai fait</h4>
+                <ul class="bullets">
+                  <li>Contrôleur de domaine, utilisateurs, groupes et stratégies (GPO).</li>
+                  <li>Serveur web Debian relié au domaine.</li>
+                  <li>Segmentation en VLAN et routage inter-VLAN, tests d'isolation.</li>
+                </ul>
+                <h4>Ce que j'en retiens</h4>
+                <p>Penser la sécurité dès l'architecture. Ce projet m'aide aujourd'hui à comprendre où tournent mes applications.</p>
+              </div>
+              <div class="project__media">
+                <figure class="figure"><button class="zoomable" type="button" data-zoom aria-label="Agrandir le schéma réseau"><img src="img/infra-schema.png" width="792" height="358" loading="lazy" alt="Schéma de l'infrastructure réseau simulée" style="background:#fff;" /></button><figcaption>Topologie simulée dans Packet Tracer.</figcaption></figure>
+              </div>
             </div>
-          </article>
+          </details>
 
-          <article class="card card--link" data-filter-item="web" data-reveal="3">
-            <div class="card__media"><img src="img/castellane-accueil.jpg" width="1600" height="793" loading="lazy" alt="Accueil de l'application Castellane Auto" /></div>
-            <div class="card__body">
-              <p class="card__kicker"><span>BTS · équipe de 3</span><span>1 mois</span></p>
-              <h3><a class="card__stretch" href="project-castellane-auto.html">Castellane Auto — auto-école</a></h3>
-              <p>Informatisation de la gestion des leçons, des moniteurs et des véhicules d'une auto-école.</p>
-              <ul class="tags"><li class="tag tag--accent">PHP</li><li class="tag">MySQL</li><li class="tag">CRUD</li></ul>
+          <details class="project" id="portfolio">
+            <summary>
+              <span class="project__title">Ce portfolio</span>
+              <span class="project__meta">Personnel · HTML, CSS, JavaScript · GitHub Pages</span>
+            </summary>
+            <div class="project__body">
+              <div>
+                <h4>Le principe</h4>
+                <p>Un site statique écrit à la main, sans framework. Un petit script PowerShell assemble l'en-tête et le pied de page communs à toutes les pages.</p>
+                <h4>Les choix</h4>
+                <ul class="bullets">
+                  <li>Accessible : navigation au clavier, contrastes suffisants, animations désactivables.</li>
+                  <li>Léger : images compressées et chargées à la demande.</li>
+                  <li>Un style inspiré des fiches d'atelier que je dématérialise au travail, avec les polices IBM Plex.</li>
+                </ul>
+                <p><a href="https://github.com/Kayzmat/Portfolio" target="_blank" rel="noopener">Code source sur GitHub</a></p>
+              </div>
             </div>
-          </article>
-
-          <article class="card card--link" data-filter-item="web" data-reveal>
-            <div class="card__media card__media--placeholder">
-              <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 010 20M12 2a15 15 0 000 20"/></svg><span class="small">Site client, plus en ligne</span></div>
-            </div>
-            <div class="card__body">
-              <p class="card__kicker"><span>BTS · client réel</span><span>2024–25</span></p>
-              <h3><a class="card__stretch" href="project-bst79.html">Site WordPress — bst79</a></h3>
-              <p>Site vitrine pour une entreprise réelle, réalisé en groupe de 4 : thème, contenus, SEO et responsive.</p>
-              <ul class="tags"><li class="tag tag--accent">WordPress</li><li class="tag">SEO</li></ul>
-            </div>
-          </article>
-
-          <article class="card card--link" data-filter-item="reseau" data-reveal="2">
-            <div class="card__media"><img src="img/infra-schema.png" width="792" height="358" loading="lazy" alt="Schéma de l'infrastructure réseau" style="object-fit:contain;background:#fff;" /></div>
-            <div class="card__body">
-              <p class="card__kicker"><span>BTS</span><span>2 mois</span></p>
-              <h3><a class="card__stretch" href="project-windows-linux.html">Infrastructure Windows &amp; Linux</a></h3>
-              <p>Domaine Active Directory, serveur web Debian, segmentation VLAN et services DNS/DHCP.</p>
-              <ul class="tags"><li class="tag tag--accent">Windows Server</li><li class="tag">Debian</li><li class="tag">Cisco</li></ul>
-            </div>
-          </article>
-
-          <article class="card card--link" data-filter-item="web" data-reveal="3">
-            <div class="card__media"><img src="img/portfolio-v2.jpg" width="800" height="455" loading="lazy" alt="Page d'accueil de ce portfolio" /></div>
-            <div class="card__body">
-              <p class="card__kicker"><span>Personnel</span><span>En continu</span></p>
-              <h3><a class="card__stretch" href="project-portfolio.html">Ce portfolio</a></h3>
-              <p>Site statique codé à la main : accessible, thème clair/sombre, rapide et sans dépendance.</p>
-              <ul class="tags"><li class="tag tag--accent">HTML</li><li class="tag">CSS</li><li class="tag">JavaScript</li></ul>
-            </div>
-          </article>
+          </details>
 
         </div>
       </div>
@@ -194,11 +244,11 @@
 
     <section class="section" style="padding-top:0;" aria-labelledby="cta-title">
       <div class="container">
-        <div class="cta-band" data-reveal>
+        <div class="cta-band">
           <div>
-            <p class="eyebrow">Recrutement</p>
+            <p class="eyebrow">Recrutement 2027</p>
             <h2 id="cta-title">Un projet vous intéresse&nbsp;?</h2>
-            <p>Je peux vous le présenter plus en détail, code et démarche compris. Je recherche une alternance Master de 2 ans dès septembre 2027.</p>
+            <p>Je peux vous le présenter plus en détail, démarche et code compris.</p>
           </div>
           <div class="btn-row">
             <a class="btn btn--light" href="contact.html">Me contacter</a>
@@ -213,8 +263,8 @@
   <footer class="site-footer">
     <div class="container footer__grid">
       <div class="footer__about">
-        <a class="brand" href="index.html" aria-label="Matéo Gonçalves Mota — accueil">
-          <span class="brand__mark" aria-hidden="true">M<span>G</span></span>
+        <a class="brand" href="index.html" aria-label="Matéo Gonçalves Mota, accueil">
+          
           <span class="brand__text">Matéo Gonçalves Mota</span>
         </a>
         <p>Développeur d'applications en alternance à la Fondation AMIPI. Je recherche une alternance de 2&nbsp;ans pour mon Master Informatique à partir de septembre&nbsp;2027.</p>
@@ -233,8 +283,8 @@
         <p class="footer__title">Expériences</p>
         <ul class="footer__links">
           <li><a href="alternance.html">Alternance 2026–2027</a></li>
-          <li><a href="stage-2.html">Stage 2 — 2026</a></li>
-          <li><a href="stage-1.html">Stage 1 — 2025</a></li>
+          <li><a href="stage-2.html">Stage 2, 2026</a></li>
+          <li><a href="stage-1.html">Stage 1, 2025</a></li>
         </ul>
       </div>
       <div>

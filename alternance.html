@@ -4,28 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Alternance à la Fondation AMIPI — Matéo Gonçalves Mota</title>
-  <meta name="description" content="Alternance de développeur d'applications à la Fondation AMIPI (2026–2027) : Base Méthodes, checklists numériques avec circuit de validation, application d'impression d'étiquettes. WinDev 2024, SQL, AS400." />
+  <meta name="description" content="Alternance de développeur d'applications à la Fondation AMIPI (2026–2027) : Base Méthodes (checklists et homologation), borne de traçabilité sur Raspberry Pi, impression d'étiquettes. WinDev 2024, SQL et RPGLE sur IBM i, web services SOAP." />
   <meta name="author" content="Matéo Gonçalves Mota" />
   <link rel="canonical" href="https://kayzmat.github.io/Portfolio/alternance.html" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:site_name" content="Matéo Gonçalves Mota — Portfolio" />
   <meta property="og:title" content="Alternance à la Fondation AMIPI — Matéo Gonçalves Mota" />
-  <meta property="og:description" content="Alternance de développeur d'applications à la Fondation AMIPI (2026–2027) : Base Méthodes, checklists numériques avec circuit de validation, application d'impression d'étiquettes. WinDev 2024, SQL, AS400." />
+  <meta property="og:description" content="Alternance de développeur d'applications à la Fondation AMIPI (2026–2027) : Base Méthodes (checklists et homologation), borne de traçabilité sur Raspberry Pi, impression d'étiquettes. WinDev 2024, SQL et RPGLE sur IBM i, web services SOAP." />
   <meta property="og:url" content="https://kayzmat.github.io/Portfolio/alternance.html" />
   <meta property="og:image" content="https://kayzmat.github.io/Portfolio/assets/images/og-image.png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Matéo Gonçalves Mota — développeur d'applications en alternance" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="theme-color" content="#1d2250" />
+  <meta name="theme-color" content="#f4f1ea" />
   <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png" />
   <link rel="manifest" href="manifest.webmanifest" />
-  <script>(function(){var d=document.documentElement;d.classList.add('js');try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')d.dataset.theme=t}catch(e){}})();</script>
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Space+Grotesk:wght@500;700&amp;display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&amp;display=swap" />
   <link rel="stylesheet" href="css/style.css" />
   <script src="js/main.js" defer></script>
 </head>
@@ -34,8 +34,7 @@
 
   <header class="site-header">
     <div class="container header__inner">
-      <a class="brand" href="index.html" aria-label="Matéo Gonçalves Mota — accueil">
-        <span class="brand__mark" aria-hidden="true">M<span>G</span></span>
+      <a class="brand" href="index.html" aria-label="Matéo Gonçalves Mota, accueil">
         <span class="brand__text">Matéo Gonçalves Mota</span>
       </a>
 
@@ -55,10 +54,6 @@
       </nav>
 
       <div class="header__actions">
-        <button class="icon-btn theme-toggle" type="button" data-theme-toggle aria-label="Changer de thème">
-          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
-          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
-        </button>
         <button class="icon-btn nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Ouvrir le menu">
           <span class="nav-toggle__bars" aria-hidden="true"><span></span><span></span><span></span></span>
         </button>
@@ -73,107 +68,122 @@
         <nav class="breadcrumb" aria-label="Fil d'Ariane">
           <ol><li><a href="index.html">Accueil</a></li><li><a href="about.html">Parcours</a></li><li aria-current="page">Alternance</li></ol>
         </nav>
-        <span class="badge"><span class="badge__dot" aria-hidden="true"></span>En cours · sept. 2026 – sept. 2027</span>
-        <h1 id="page-title" style="margin-top:1rem;">Développeur d'applications à la Fondation AMIPI</h1>
+        <p class="eyebrow">En cours · sept. 2026 – sept. 2027</p>
+        <h1 id="page-title" style="margin-top:.75rem;">Développeur d'applications à la Fondation AMIPI</h1>
         <p class="lead">
-          En alternance pendant ma Licence Informatique, je conçois et développe des applications utilisées par tous les services
-          de l'entreprise — méthodes, production, qualité, maintenance… : des outils WinDev connectés à l'ERP AS400, qui remplacent le papier et les manipulations manuelles.
+          La Fondation AMIPI fabrique des faisceaux électriques dans 6 usines. En alternance pendant ma Licence, je développe
+          les outils des services Méthodes, Production, Qualité et Maintenance, reliés à l'ERP qui tourne sur un IBM&nbsp;i (AS400).
         </p>
         <dl class="meta-grid">
-          <div><dt>Entreprise</dt><dd>Fondation AMIPI — industrie</dd></div>
-          <div><dt>Utilisateurs</dt><dd>Tous les services</dd></div>
-          <div><dt>Formation</dt><dd>Licence Informatique — ESUPEC</dd></div>
-          <div><dt>Stack</dt><dd>WinDev 2024 · SQL · AS400 · RDI</dd></div>
+          <div><dt>Entreprise</dt><dd>Fondation AMIPI, industrie</dd></div>
+          <div><dt>Formation</dt><dd>Licence Informatique, ESUPEC</dd></div>
+          <div><dt>Langages</dt><dd>WLangage, SQL, RPGLE, Java</dd></div>
+          <div><dt>Environnement</dt><dd>WinDev 2024 · IBM i · Db2 for i · RDI · 5250</dd></div>
         </dl>
       </div>
     </section>
 
-    <!-- Contexte -->
-    <section class="section" aria-labelledby="ctx-title">
-      <div class="container split">
-        <div class="prose" data-reveal>
-          <p class="eyebrow"><span class="eyebrow__num">01</span> Contexte</p>
-          <h2 id="ctx-title">Un projet commencé en stage, devenu une application complète</h2>
-          <p>
-            La Fondation AMIPI dispose de plusieurs usines de production. Chaque <strong>moyen de production</strong> (machine,
-            outillage, poste) doit être paramétré, homologué puis entretenu, et chacune de ces étapes suit une checklist
-            de contrôles.
-          </p>
-          <p>
-            Lors de mon <a href="stage-2.html">second stage</a>, j'ai développé une première version numérique des
-            checklists de maintenance. Je l'ai ensuite poursuivie en alternance : la Base Méthodes
-            couvre aujourd'hui tout le cycle de vie des checklists, avec un circuit de validation et un historique.
-          </p>
-        </div>
-        <aside class="aside-card sticky" data-reveal="2">
-          <div class="panel">
-            <h3>Mon rôle</h3>
-            <ul class="checklist">
-              <li>Recueil des besoins auprès des services concernés</li>
-              <li>Conception des écrans et des données</li>
-              <li>Développement WinDev et requêtes SQL sur l'AS400</li>
-              <li>Présentation aux utilisateurs et ajustements</li>
-            </ul>
-          </div>
-        </aside>
-      </div>
-    </section>
-
     <!-- Base Méthodes -->
-    <section class="section section--alt" id="base-methodes" aria-labelledby="bm-title">
+    <section class="section" id="base-methodes" aria-labelledby="bm-title">
       <div class="container">
         <div class="section-head">
           <div>
-            <p class="eyebrow"><span class="eyebrow__num">02</span> Projet principal</p>
-            <h2 id="bm-title">Base Méthodes</h2>
-            <p class="lead">Remplacer les checklists papier des moyens de production par une application, de la saisie à l'archivage.</p>
+            <p class="eyebrow">Projet principal · WinDev 2024 · Db2 for i</p>
+            <h2 id="bm-title">Base Méthodes : les checklists des moyens de production</h2>
+            <p class="lead">J'ai commencé cette application pendant mon stage de 2026. En alternance, je l'ai reprise et le cahier des charges s'est élargi : paramétrage, homologation, maintenance préventive.</p>
           </div>
         </div>
 
         <div class="grid grid--2" style="align-items:start;">
-          <div class="stack" style="--stack:1.25rem;" data-reveal>
+          <div class="stack" style="--stack:1.25rem;">
             <div class="panel">
               <h3>Avant</h3>
-              <p class="muted">Imprimer la checklist, cocher et annoter à la main, faire signer, scanner, classer. Difficile de savoir où en est une homologation, et de retrouver un contrôle passé.</p>
+              <p class="muted">Pour chaque moyen de production, on imprimait une checklist vierge, on écrivait « OK » à la main sur chaque point, puis la feuille circulait pour les signatures. Difficile de savoir où en était une homologation, et de retrouver un ancien contrôle.</p>
             </div>
             <div class="panel panel--soft">
               <h3>Après</h3>
-              <p>Les checklists se remplissent dans l'application, la validation circule toute seule entre les responsables, et tout l'historique se consulte et s'imprime en quelques clics.</p>
+              <p>Les checklists se remplissent à l'écran. Les responsables valident depuis leur poste, prévenus par mail. Chaque checklist reste dans l'historique et se réimprime à l'identique.</p>
             </div>
           </div>
-          <figure class="figure" data-reveal="2">
+          <figure class="figure">
             <button class="zoomable" type="button" data-zoom aria-label="Agrandir la capture de la Base Méthodes">
-              <img src="img/base-methodes.png" width="1185" height="666" loading="lazy" alt="Fenêtre WinDev « Base Méthodes — Liste des réalisations » avec filtres (type, état, emplacement, site, famille), liste des moyens et boutons Historique checklist, Homologation, Maintenance, Impression QR codes" />
+              <img src="img/base-methodes.png" width="1185" height="666" loading="lazy" alt="Fenêtre WinDev « Base Méthodes, Liste des réalisations » avec filtres, liste des moyens et boutons Historique checklist, Homologation, Maintenance" />
             </button>
-            <figcaption>Liste des réalisations : filtres, actions sur les moyens et accès aux checklists (vue éditeur WinDev).</figcaption>
+            <figcaption>Liste des moyens de production : un moyen en attente d'homologation apparaît en orange.</figcaption>
           </figure>
         </div>
 
-        <h3 style="margin:3rem 0 1.5rem;">Fonctionnalités</h3>
-        <div class="grid grid--3">
-          <div class="feature" data-reveal>
-            <div class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3 8-8"/><path d="M20 12v6a2 2 0 01-2 2H6a2 2 0 01-2-2V6a2 2 0 012-2h9"/></svg></div>
-            <div><h3>3 types de checklists</h3><p>Paramétrage, homologation et maintenance préventive, rattachées à chaque moyen de production.</p></div>
+        <h3 style="margin:3rem 0 1rem;">Le parcours d'un moyen</h3>
+        <div class="flow" aria-label="Parcours d'un moyen de production">
+          <div class="flow__step"><strong>1. Paramétrage</strong>Service Méthodes : les points à vérifier, et ceux qui ne sont pas vérifiables sur ce moyen.</div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step"><strong>2. Homologation</strong>Contrôle de chaque point sur le moyen, puis désignation des valideurs.</div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step"><strong>3. Validation</strong>Maintenance, Qualité et Production valident, chacun depuis son poste.</div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step"><strong>4. Maintenance</strong>À chaque maintenance préventive, une nouvelle checklist et sa fiche imprimée.</div>
+        </div>
+
+        <div class="stack" style="margin-top:3rem;--stack:2rem;">
+          <div class="prose">
+            <h3>Les choix qui comptaient</h3>
+            <ul class="checklist">
+              <li><strong>Tout ou rien à l'enregistrement.</strong> Si une étape échoue (checklist, homologation, circuit de validation), tout ce qui a été écrit est annulé. Sinon l'utilisateur ne pourrait pas recommencer proprement.</li>
+              <li><strong>Mails envoyés en arrière-plan.</strong> Les adresses sont vérifiées avant d'enregistrer, puis l'envoi part dans un thread pour ne pas bloquer l'écran plusieurs secondes.</li>
+              <li><strong>Une fiche imprimée qui se suffit à elle-même.</strong> L'état relit tout dans la base à partir de 4 paramètres : n'importe quelle checklist se réimprime depuis l'historique, telle qu'elle était le jour même.</li>
+              <li><strong>Une homologation suit son paramétrage.</strong> Si les Méthodes refont le paramétrage, l'homologation en attente est annulée et doit être refaite.</li>
+            </ul>
+            <p style="margin-top:1.25rem;">Résultat : l'application est déployée sur les 6 usines, avec une notice utilisateur que j'ai rédigée.</p>
           </div>
-          <div class="feature" data-reveal="2">
-            <div class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.9M16 3.1a4 4 0 010 7.8"/></svg></div>
-            <div><h3>Validation à 5 responsables</h3><p>Une homologation n'est validée qu'après l'accord de chacun des 5 responsables concernés.</p></div>
+          <div>
+            <div class="code-window" role="region" aria-label="Extrait de code WLangage et SQL de la Base Méthodes">
+              <div class="code-window__bar"><span class="code-window__title">FEN_00_ListeMoyens · sélection d'une ligne</span></div>
+<pre><code><span class="l"><span class="tok-c">// Quels boutons afficher pour le moyen choisi ?</span></span><span class="l"><span class="tok-c">// Une homologation ne compte que si elle suit</span></span><span class="l"><span class="tok-c">// le dernier paramétrage.</span></span><span class="l">sTxtReq = [</span><span class="l">  <span class="tok-k">SELECT</span></span><span class="l">  (<span class="tok-k">SELECT</span> COUNT(*) <span class="tok-k">FROM</span> BIB.FSMTMOCL MCL</span><span class="l">    <span class="tok-k">WHERE</span> MCL.TYPECL = <span class="tok-s">'PARAMETRAGE'</span> …) <span class="tok-k">AS</span> NBPARAM,</span><span class="l">  (<span class="tok-k">SELECT</span> COUNT(*) <span class="tok-k">FROM</span> BIB.FSMTMOHO HOM</span><span class="l">    <span class="tok-k">WHERE</span> HOM.HOSTATUT = <span class="tok-s">'ATTENTE'</span></span><span class="l">    <span class="tok-k">AND</span> HOM.DATEUR &gt;= (<span class="tok-k">SELECT</span> MAX(…))) <span class="tok-k">AS</span> NBATTENTE,</span><span class="l">  (…même calcul pour <span class="tok-s">'VALIDEE'</span>…) <span class="tok-k">AS</span> NBVALIDEES</span><span class="l">  <span class="tok-k">FROM</span> SYSIBM.SYSDUMMY1 DUM</span><span class="l">]</span><span class="l">…</span><span class="l"><span class="tok-f">BTN_Homologation</span>..Visible = (nNbParam &gt; 0 <span class="tok-k">ET</span> nNbAttente = 0 <span class="tok-k">ET</span> nNbValidees = 0)</span><span class="l"><span class="tok-f">BTN_Maintenance</span>..Visible  = (nNbValidees &gt; 0)</span></code></pre>
+              <div class="code-window__foot"><span>WLangage + SQL Db2 for i</span><span>extrait raccourci</span></div>
+            </div>
+            <p class="code-note">Une seule requête remplace deux allers-retours vers l'AS400 : la Maintenance n'apparaît qu'une fois l'homologation validée par les 3 responsables.</p>
           </div>
-          <div class="feature" data-reveal="3">
-            <div class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg></div>
-            <div><h3>E-mails automatiques</h3><p>Chaque étape du circuit prévient les bonnes personnes, sans relance manuelle.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Borne -->
+    <section class="section section--alt" id="borne" aria-labelledby="borne-title">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Matériel d'atelier · Raspberry Pi · SOAP · RPGLE</p>
+            <h2 id="borne-title">Borne de traçabilité des faisceaux</h2>
+            <p class="lead">Une borne à écran tactile, sur Raspberry Pi, qui assure la traçabilité de chaque faisceau dans l'atelier, en lien avec l'ERP. Je suis intervenu de l'écran jusqu'aux programmes du serveur.</p>
           </div>
-          <div class="feature" data-reveal>
-            <div class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v5h5"/><path d="M3.05 13A9 9 0 106 5.3L3 8"/><path d="M12 7v5l4 2"/></svg></div>
-            <div><h3>Historique</h3><p>Toutes les checklists d'un moyen restent consultables : qui a contrôlé quoi, et quand.</p></div>
+        </div>
+
+        <div class="flow" aria-label="Chaîne technique de la borne">
+          <div class="flow__step"><strong>Borne tactile</strong>Raspberry Pi, application Java</div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step"><strong>Web services SOAP</strong>Publiés avec IWS sur l'IBM i, appelés aussi depuis WinDev</div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step"><strong>Programmes SQLRPGLE</strong>SQL embarqué, compilés en 5250</div>
+          <span class="flow__arrow" aria-hidden="true">→</span>
+          <div class="flow__step"><strong>ERP</strong>Base Db2 for i</div>
+        </div>
+
+        <div class="grid grid--2" style="margin-top:2.5rem;align-items:start;">
+          <div class="prose">
+            <h3>Deux anomalies corrigées dans les web services</h3>
+            <ul class="checklist">
+              <li>Un même numéro de faisceau pouvait exister dans plusieurs usines : la borne ne savait pas lequel prendre.</li>
+              <li>Un retour de production créait des doublons.</li>
+            </ul>
           </div>
-          <div class="feature" data-reveal="2">
-            <div class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9V2h12v7"/><path d="M6 18H4a2 2 0 01-2-2v-5a2 2 0 012-2h16a2 2 0 012 2v5a2 2 0 01-2 2h-2"/><path d="M6 14h12v8H6z"/></svg></div>
-            <div><h3>Impression des états</h3><p>Les états et documents utiles se génèrent directement depuis l'application.</p></div>
-          </div>
-          <div class="feature" data-reveal="3">
-            <div class="icon-tile" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M21 12c0 1.7-4 3-9 3s-9-1.3-9-3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5"/></svg></div>
-            <div><h3>Données dans l'ERP</h3><p>Les données vivent dans l'AS400 : requêtes SQL depuis WinDev et fichiers créés avec RDI.</p></div>
+          <div class="prose">
+            <h3>Le reste de mon intervention</h3>
+            <ul class="checklist">
+              <li>Modification et optimisation des programmes SQLRPGLE, compilés sur l'IBM&nbsp;i et déployés avec IWS.</li>
+              <li>Appel des web services depuis WinDev.</li>
+              <li>Refonte de l'interface tactile et déploiement en Java sur le Raspberry Pi.</li>
+              <li>Depuis la Base Méthodes, chaque borne est appairée au moyen de production qu'elle suit.</li>
+            </ul>
           </div>
         </div>
       </div>
@@ -182,49 +192,41 @@
     <!-- Étiquettes -->
     <section class="section" id="etiquettes" aria-labelledby="et-title">
       <div class="container split">
-        <div class="prose" data-reveal>
-          <p class="eyebrow"><span class="eyebrow__num">03</span> Outil métier</p>
-          <h2 id="et-title">Application d'impression d'étiquettes</h2>
+        <div class="prose">
+          <p class="eyebrow">Outil métier · WinDev</p>
+          <h2 id="et-title">Impression d'étiquettes</h2>
           <p>
-            Pour imprimer certaines étiquettes, il fallait lancer à la main des commandes dans un langage spécifique :
-            une opération lente, réservée aux personnes qui connaissaient la syntaxe, et source d'erreurs.
+            Pour imprimer certaines étiquettes, il fallait taper à la main des commandes dans un langage spécifique.
+            C'était lent, réservé à ceux qui connaissaient la syntaxe, et source d'erreurs.
           </p>
           <p>
-            J'ai développé une application qui remplace ces commandes par une interface simple : on choisit ce que
-            l'on veut imprimer, l'application construit et envoie la commande. <strong>L'impression est plus rapide et
-            accessible à toute l'équipe.</strong>
+            L'application remplace ces commandes par une interface : on choisit ce que l'on veut imprimer, elle construit
+            et envoie la commande. <strong>L'impression est plus rapide et accessible à toute l'équipe.</strong>
           </p>
         </div>
-        <div class="panel" data-reveal="2">
-          <h3>En résumé</h3>
-          <dl class="meta-grid" style="grid-template-columns:1fr;margin-top:0;">
-            <div><dt>Problème</dt><dd>Commandes manuelles, lentes et techniques</dd></div>
-            <div><dt>Solution</dt><dd>Interface WinDev qui génère la commande</dd></div>
-            <div><dt>Résultat</dt><dd>Impression plus rapide et plus simple</dd></div>
-          </dl>
-        </div>
+        <dl class="meta-grid" style="grid-template-columns:1fr;margin-top:0;">
+          <div><dt>Problème</dt><dd>Commandes manuelles, lentes et techniques</dd></div>
+          <div><dt>Solution</dt><dd>Interface WinDev qui génère la commande</dd></div>
+          <div><dt>Résultat</dt><dd>Impression plus rapide et plus simple</dd></div>
+        </dl>
       </div>
     </section>
 
-    <!-- Compétences -->
+    <!-- Acquis -->
     <section class="section section--alt" aria-labelledby="skills-title">
       <div class="container">
-        <div class="section-head">
-          <div>
-            <p class="eyebrow"><span class="eyebrow__num">04</span> Acquis</p>
-            <h2 id="skills-title">Ce que l'alternance me fait progresser</h2>
-          </div>
-        </div>
+        <p class="eyebrow">Acquis</p>
+        <h2 id="skills-title" style="margin:.75rem 0 1.5rem;">Ce que cette alternance m'apprend</h2>
         <div class="grid grid--2">
-          <ul class="checklist" data-reveal>
-            <li><strong>Mener un projet de bout en bout</strong>, du recueil des besoins à la mise en service.</li>
-            <li><strong>Modéliser un processus métier</strong> : états d'une checklist, rôles des valideurs, notifications.</li>
-            <li><strong>Travailler avec un ERP industriel</strong> : données AS400, SQL et RDI.</li>
+          <ul class="checklist">
+            <li><strong>Reprendre et faire évoluer une application</strong> quand le cahier des charges change en cours de route.</li>
+            <li><strong>Travailler sur toute la chaîne</strong> : écran WinDev, web services, programmes RPGLE, base Db2.</li>
+            <li><strong>Penser aux cas d'erreur</strong> : une application utilisée dans 6 usines ne doit jamais laisser de données à moitié enregistrées.</li>
           </ul>
-          <ul class="checklist" data-reveal="2">
-            <li><strong>Communiquer avec des utilisateurs non techniques</strong> et présenter mon travail.</li>
-            <li><strong>Maintenir des applications utilisées au quotidien</strong> par toute l'entreprise, avec l'exigence de fiabilité que cela implique.</li>
-            <li><strong>Gagner en autonomie</strong> en m'organisant entre école et entreprise.</li>
+          <ul class="checklist">
+            <li><strong>Écrire pour les utilisateurs</strong> : notice, messages clairs, mails compréhensibles.</li>
+            <li><strong>Échanger avec des services non techniques</strong> : Méthodes, Qualité, Production, Maintenance.</li>
+            <li><strong>M'organiser entre l'université et l'entreprise.</strong></li>
           </ul>
         </div>
       </div>
@@ -233,26 +235,9 @@
     <section class="section" aria-label="Navigation entre expériences">
       <div class="container container--narrow">
         <nav class="pager" aria-label="Expériences">
-          <a href="stage-2.html"><span>← Précédent</span><strong>Stage 2 — 2026</strong></a>
-          <a class="pager__next" href="projects.html"><span>Ensuite →</span><strong>Mes projets</strong></a>
+          <a href="stage-2.html"><span>← Précédent</span><strong>Stage 2, 2026</strong></a>
+          <a class="pager__next" href="projects.html"><span>Ensuite →</span><strong>Projets de BTS</strong></a>
         </nav>
-      </div>
-    </section>
-
-    <section class="section" style="padding-top:0;" aria-labelledby="cta-title">
-      <div class="container">
-        <div class="cta-band" data-reveal>
-          <div>
-            <p class="eyebrow">Et après&nbsp;?</p>
-            <h2 id="cta-title">Je cherche une alternance pour mon Master</h2>
-            <p>2 ans à partir de <strong>septembre 2027</strong>, Master Informatique à l'Université d'Angers. Ouvert à toutes les technologies, idéalement dans l'industrie.</p>
-            <ul class="cta-band__list"><li>5 sem. université / 4 sem. entreprise jusqu'en mars</li><li>Puis temps plein en entreprise</li></ul>
-          </div>
-          <div class="btn-row">
-            <a class="btn btn--light" href="contact.html">Me contacter</a>
-            <a class="btn btn--outline-light" href="docs/cv.pdf" target="_blank" rel="noopener">Voir mon CV</a>
-          </div>
-        </div>
       </div>
     </section>
 
@@ -261,8 +246,8 @@
   <footer class="site-footer">
     <div class="container footer__grid">
       <div class="footer__about">
-        <a class="brand" href="index.html" aria-label="Matéo Gonçalves Mota — accueil">
-          <span class="brand__mark" aria-hidden="true">M<span>G</span></span>
+        <a class="brand" href="index.html" aria-label="Matéo Gonçalves Mota, accueil">
+          
           <span class="brand__text">Matéo Gonçalves Mota</span>
         </a>
         <p>Développeur d'applications en alternance à la Fondation AMIPI. Je recherche une alternance de 2&nbsp;ans pour mon Master Informatique à partir de septembre&nbsp;2027.</p>
@@ -281,8 +266,8 @@
         <p class="footer__title">Expériences</p>
         <ul class="footer__links">
           <li><a href="alternance.html">Alternance 2026–2027</a></li>
-          <li><a href="stage-2.html">Stage 2 — 2026</a></li>
-          <li><a href="stage-1.html">Stage 1 — 2025</a></li>
+          <li><a href="stage-2.html">Stage 2, 2026</a></li>
+          <li><a href="stage-1.html">Stage 1, 2025</a></li>
         </ul>
       </div>
       <div>
