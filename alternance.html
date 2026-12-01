@@ -4,14 +4,14 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Alternance à la Fondation AMIPI — Matéo Gonçalves Mota</title>
-  <meta name="description" content="Alternance de développeur d'applications à la Fondation AMIPI (2026–2027)&nbsp;: Base Méthodes (checklists et homologation), borne de traçabilité sur Raspberry Pi, impression d'étiquettes. WinDev 2024, SQL et RPGLE sur IBM i, web services SOAP." />
+  <meta name="description" content="Alternance à la Fondation AMIPI&nbsp;: checklists des moyens de production sur 6 usines, borne de traçabilité sur Raspberry Pi. WinDev, SQL, RPGLE sur IBM&nbsp;i." />
   <meta name="author" content="Matéo Gonçalves Mota" />
   <link rel="canonical" href="https://kayzmat.github.io/Portfolio/alternance.html" />
   <meta property="og:type" content="website" />
   <meta property="og:locale" content="fr_FR" />
   <meta property="og:site_name" content="Matéo Gonçalves Mota — Portfolio" />
   <meta property="og:title" content="Alternance à la Fondation AMIPI — Matéo Gonçalves Mota" />
-  <meta property="og:description" content="Alternance de développeur d'applications à la Fondation AMIPI (2026–2027)&nbsp;: Base Méthodes (checklists et homologation), borne de traçabilité sur Raspberry Pi, impression d'étiquettes. WinDev 2024, SQL et RPGLE sur IBM i, web services SOAP." />
+  <meta property="og:description" content="Alternance à la Fondation AMIPI&nbsp;: checklists des moyens de production sur 6 usines, borne de traçabilité sur Raspberry Pi. WinDev, SQL, RPGLE sur IBM&nbsp;i." />
   <meta property="og:url" content="https://kayzmat.github.io/Portfolio/alternance.html" />
   <meta property="og:image" content="https://kayzmat.github.io/Portfolio/assets/images/og-image.png" />
   <meta property="og:image:width" content="1200" />
@@ -40,8 +40,8 @@
 
       <nav class="nav" id="site-nav" aria-label="Navigation principale">
         <ul class="nav__list">
-          <li><a class="nav__link" href="index.html" data-nav="home">Accueil</a></li>
-          <li><a class="nav__link" href="about.html" data-nav="parcours" aria-current="page">Parcours</a></li>
+          <li><a class="nav__link" href="alternance.html" data-nav="experiences" aria-current="page">Expériences</a></li>
+          <li><a class="nav__link" href="about.html" data-nav="parcours">Parcours</a></li>
           <li><a class="nav__link" href="projects.html" data-nav="projets">Projets</a></li>
           <li><a class="nav__link" href="skills.html" data-nav="competences">Compétences</a></li>
           <li><a class="nav__link" href="veille.html" data-nav="veille">Veille</a></li>
@@ -65,8 +65,8 @@
 
     <section class="page-hero" aria-labelledby="page-title">
       <div class="container">
-        <nav class="breadcrumb" aria-label="Fil d'Ariane">
-          <ol><li><a href="index.html">Accueil</a></li><li><a href="about.html">Parcours</a></li><li aria-current="page">Alternance</li></ol>
+        <nav class="subnav" aria-label="Mes expériences">
+          <ul><li><a href="alternance.html" aria-current="page">Alternance</a></li><li><a href="stage-2.html">Stage 2026</a></li><li><a href="stage-1.html">Stage 2025</a></li></ul>
         </nav>
         <p class="eyebrow">En cours&nbsp;· sept. 2026 – sept. 2027</p>
         <h1 id="page-title" style="margin-top:.75rem;">Développeur d'applications à la Fondation AMIPI</h1>
@@ -80,6 +80,11 @@
           <div><dt>Langages</dt><dd>WLangage, SQL, RPGLE</dd></div>
           <div><dt>Environnement</dt><dd>WinDev 2024&nbsp;· IBM i&nbsp;· Db2 for i&nbsp;· RDI&nbsp;· 5250</dd></div>
         </dl>
+        <ul class="toc" aria-label="Sur cette page">
+          <li><a href="#base-methodes">Base Méthodes</a></li>
+          <li><a href="#borne">Borne de traçabilité</a></li>
+          <li><a href="#etiquettes">Impression d'étiquettes</a></li>
+        </ul>
       </div>
     </section>
 
@@ -134,6 +139,13 @@
               <li><strong>Une homologation suit son paramétrage.</strong> Si les Méthodes refont le paramétrage, l'homologation en attente est annulée et doit être refaite.</li>
             </ul>
             <p style="margin-top:1.25rem;">Résultat&nbsp;: l'application est déployée sur les 6 usines, avec une notice utilisateur que j'ai rédigée.</p>
+            <dl class="meta-grid">
+              <div><dt>Usines</dt><dd>6</dd></div>
+              <div><dt>Moyens recensés</dt><dd>Environ 4&nbsp;500</dd></div>
+              <div><dt>Paramétrages saisis</dt><dd>120</dd></div>
+              <div><dt>Homologations / maintenances</dt><dd>25 / 65</dd></div>
+            </dl>
+            <p class="muted" style="margin-top:.5rem;font-size:.88rem;">Chiffres au 1<sup>er</sup>&nbsp;décembre 2026.</p>
           </div>
           <div>
             <div class="code-window" role="region" aria-label="Extrait de code WLangage et SQL de la Base Méthodes">
@@ -154,7 +166,7 @@
           <div>
             <p class="eyebrow">Matériel d'atelier&nbsp;· Raspberry Pi&nbsp;· SOAP&nbsp;· RPGLE</p>
             <h2 id="borne-title">Borne de traçabilité des faisceaux</h2>
-            <p class="lead">Une borne à écran tactile, sur Raspberry Pi, qui assure la traçabilité de chaque faisceau dans l'atelier, en lien avec l'ERP. Je suis intervenu de l'écran jusqu'aux programmes du serveur.</p>
+            <p class="lead">Une borne tactile par usine, sur Raspberry Pi. L'opérateur scanne l'étiquette d'un faisceau et voit tout son parcours, lu dans l'ERP&nbsp;: étapes de fabrication, opérateurs, défauts, rebut, retour production. Je suis intervenu de l'écran jusqu'aux programmes du serveur.</p>
           </div>
         </div>
 
@@ -169,10 +181,25 @@
         </div>
 
         <div class="grid grid--2" style="margin-top:2.5rem;align-items:start;">
+          <figure class="figure">
+            <button class="zoomable" type="button" data-zoom aria-label="Agrandir l'écran d'un faisceau">
+              <img src="img/borne-faisceau.png" width="800" height="480" loading="lazy" alt="Écran de la borne après un scan&nbsp;: bandeau du faisceau avec le statut Conforme, puis les étapes de fabrication avec l'opérateur et l'heure de passage" />
+            </button>
+            <figcaption>Après un scan&nbsp;: le statut du faisceau et ses étapes. Données masquées.</figcaption>
+          </figure>
+          <figure class="figure">
+            <button class="zoomable" type="button" data-zoom aria-label="Agrandir l'écran de choix de l'usine">
+              <img src="img/borne-choix-usine.png" width="800" height="480" loading="lazy" alt="Écran de la borne&nbsp;: 2 faisceaux portent ce numéro, un à l'usine de Cholet et un à l'usine du Mans, avec un bouton Consulter pour chacun" />
+            </button>
+            <figcaption>Un même numéro dans deux usines&nbsp;: la borne demande laquelle. Données masquées.</figcaption>
+          </figure>
+        </div>
+
+        <div class="grid grid--2" style="margin-top:2.5rem;align-items:start;">
           <div class="prose">
             <h3>Deux anomalies corrigées dans les web services</h3>
             <ul class="checklist">
-              <li>Un même numéro de faisceau pouvait exister dans plusieurs usines&nbsp;: la borne ne savait pas lequel prendre.</li>
+              <li>Un même numéro de faisceau pouvait exister dans plusieurs usines&nbsp;: la borne ne savait pas lequel prendre. Elle propose maintenant de choisir l'usine.</li>
               <li>Un retour de production créait des doublons.</li>
             </ul>
           </div>
@@ -183,6 +210,7 @@
               <li>Appel des web services depuis WinDev.</li>
               <li>Refonte de l'interface tactile, puis génération de l'archive Java depuis WinDev et déploiement sur le Raspberry Pi.</li>
               <li>Depuis la Base Méthodes, chaque borne est appairée au moyen de production qu'elle suit.</li>
+              <li>Nouvelle version mise en service le 10&nbsp;novembre 2026.</li>
             </ul>
           </div>
         </div>
@@ -193,21 +221,29 @@
     <section class="section" id="etiquettes" aria-labelledby="et-title">
       <div class="container split">
         <div class="prose">
-          <p class="eyebrow">Outil métier&nbsp;· WinDev</p>
+          <p class="eyebrow">Outil métier&nbsp;· WinDev&nbsp;· en phase de tests</p>
           <h2 id="et-title">Impression d'étiquettes</h2>
           <p>
-            Pour imprimer certaines étiquettes, il fallait taper à la main des commandes dans un langage spécifique.
-            C'était lent, réservé à ceux qui connaissaient la syntaxe, et source d'erreurs.
+            Pour imprimer certaines étiquettes, il faut aujourd'hui taper à la main des commandes dans un langage spécifique.
+            C'est lent, réservé à ceux qui connaissent la syntaxe, et source d'erreurs.
           </p>
           <p>
-            L'application remplace ces commandes par une interface&nbsp;: on choisit ce que l'on veut imprimer, elle construit
-            et envoie la commande. <strong>L'impression est plus rapide et accessible à toute l'équipe.</strong>
+            L'application regroupe trois types d'étiquettes&nbsp;: étiquettes client GALIA, étiquettes internes de fabrication
+            et étiquettes au format routage. On choisit le type, on saisit le numéro de lot ou d'OF, et l'application construit
+            puis envoie la commande à l'imprimante.
           </p>
+          <p>Elle est en phase de tests et n'est pas encore utilisée en production.</p>
+          <figure class="figure" style="margin-top:1.5rem;">
+            <button class="zoomable" type="button" data-zoom aria-label="Agrandir l'accueil de l'application d'étiquettes">
+              <img src="img/etiquettes-accueil.png" width="842" height="538" loading="lazy" alt="Accueil de l'application Impression des étiquettes&nbsp;: trois cartes, Étiquettes GALIA client, UC internes Fabrication et UC Routage, chacune avec un bouton Ouvrir" />
+            </button>
+            <figcaption>L'accueil&nbsp;: un type d'étiquette par carte. Chemin de l'imprimante masqué.</figcaption>
+          </figure>
         </div>
         <dl class="meta-grid" style="grid-template-columns:1fr;margin-top:0;">
           <div><dt>Problème</dt><dd>Commandes manuelles, lentes et techniques</dd></div>
           <div><dt>Solution</dt><dd>Interface WinDev qui génère la commande</dd></div>
-          <div><dt>Résultat</dt><dd>Impression plus rapide et plus simple</dd></div>
+          <div><dt>Statut</dt><dd>En tests, pas encore en production</dd></div>
         </dl>
       </div>
     </section>
@@ -275,7 +311,6 @@
         <ul class="footer__links">
           <li><a href="mailto:mateo.goncalves@sfr.fr">mateo.goncalves@sfr.fr</a></li>
           <li><a href="https://www.linkedin.com/in/mat%C3%A9o-gon%C3%A7alves-mota" target="_blank" rel="noopener">LinkedIn</a></li>
-          <li><a href="https://github.com/Kayzmat" target="_blank" rel="noopener">GitHub</a></li>
           <li><a href="docs/cv.pdf" target="_blank" rel="noopener">CV (PDF)</a></li>
         </ul>
       </div>

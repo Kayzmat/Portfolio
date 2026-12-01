@@ -5,7 +5,7 @@
 #   <!--
 #   title: Titre de la page
 #   description: Description pour les moteurs de recherche
-#   nav: home | parcours | projets | competences | veille | contact   (lien actif du menu)
+#   nav: home | experiences | parcours | projets | competences | veille | contact   (lien actif du menu)
 #   base: /Portfolio/   (facultatif, utilisé par 404.html)
 #   -->
 # Un bloc <!--@head--> ... <!--@endhead--> est ajouté à la fin du <head>.

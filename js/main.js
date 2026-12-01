@@ -1,13 +1,8 @@
 /* ==========================================================================
    Portfolio — interactions communes
-   Menu mobile, header, animations, filtres, lightbox, copie, toast.
+   Menu mobile, header, lightbox, copie de l’e-mail, formulaire, toast.
    Aucun framework : chaque module vérifie la présence de ses éléments.
    ========================================================================== */
-
-const root = document.documentElement;
-const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-
 
 /* ── Menu mobile ── */
 function initNav() {
@@ -41,54 +36,6 @@ function initHeader() {
   const update = () => header.classList.toggle('is-scrolled', window.scrollY > 8);
   update();
   window.addEventListener('scroll', update, { passive: true });
-}
-
-/* ── Apparition au défilement ── */
-function initReveal() {
-  const items = document.querySelectorAll('[data-reveal]');
-  if (!items.length) return;
-  if (reduceMotion || !('IntersectionObserver' in window)) {
-    items.forEach(el => el.classList.add('is-visible'));
-    return;
-  }
-  const obs = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) { entry.target.classList.add('is-visible'); obs.unobserve(entry.target); }
-    });
-  }, { rootMargin: '0px 0px -8% 0px', threshold: .08 });
-  items.forEach(el => obs.observe(el));
-}
-
-/* ── Filtres de projets ── */
-function initFilters() {
-  document.querySelectorAll('[data-filters]').forEach(group => {
-    const target = document.querySelector(group.dataset.filters);
-    if (!target) return;
-    const items = [...target.querySelectorAll('[data-filter-item]')];
-    const buttons = [...group.querySelectorAll('[data-filter]')];
-    const status = document.querySelector(group.dataset.filtersStatus || '');
-
-    buttons.forEach(btn => {
-      const key = btn.dataset.filter;
-      const count = key === 'all' ? items.length : items.filter(i => i.dataset.filterItem.split(' ').includes(key)).length;
-      const badge = document.createElement('span');
-      badge.className = 'filter__count';
-      badge.textContent = count;
-      badge.setAttribute('aria-hidden', 'true');
-      btn.append(badge);
-
-      btn.addEventListener('click', () => {
-        buttons.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-        let visible = 0;
-        items.forEach(item => {
-          const show = key === 'all' || item.dataset.filterItem.split(' ').includes(key);
-          item.hidden = !show;
-          if (show) { visible += 1; item.classList.add('is-visible'); }
-        });
-        if (status) status.textContent = `${visible} projet${visible > 1 ? 's' : ''} affiché${visible > 1 ? 's' : ''}`;
-      });
-    });
-  });
 }
 
 /* ── Lightbox pour les captures ── */
@@ -181,8 +128,6 @@ function init() {
   initProjectAnchor();
   initNav();
   initHeader();
-  initReveal();
-  initFilters();
   initLightbox();
   initCopy();
   initContactForm();

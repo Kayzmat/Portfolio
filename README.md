@@ -1,7 +1,7 @@
 # Portfolio — Matéo Gonçalves Mota
 
 Développeur d'applications en alternance à la **Fondation AMIPI** (Licence Informatique, ESUPEC Cholet).
-🎓 **Recherche une alternance de 2 ans à partir de septembre 2027** pour un Master Informatique à l'Université d'Angers.
+🎓 **Recherche une alternance de 2 ans à partir d'octobre 2027** pour un Master Informatique à l'Université d'Angers.
 
 🔗 **https://kayzmat.github.io/Portfolio/**
 
@@ -25,7 +25,7 @@ Site **100 % statique**, sans framework ni dépendance :
 
 - **HTML sémantique** et accessible : lien d'évitement, navigation clavier, contrastes WCAG AA, `prefers-reduced-motion`.
 - **CSS** organisé autour de variables, style « fiche d'atelier » (papier, trait fin, polices IBM Plex), sans thème sombre.
-- **JavaScript** léger et non bloquant : menu mobile, filtres de projets, aperçu des captures, copie de l'e-mail.
+- **JavaScript** léger et non bloquant : menu mobile, aperçu des captures, copie de l'e-mail.
 - **Veille** : articles récupérés via l'API publique de Dev.to, insérés sans `innerHTML` (pas d'injection possible).
 - **SEO** : titres et descriptions uniques, URL canoniques, Open Graph, données structurées `Person`, `sitemap.xml`.
 - **Performances** : captures compressées, chargement différé, dimensions d'images déclarées.
